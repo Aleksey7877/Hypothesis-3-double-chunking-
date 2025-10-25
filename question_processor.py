@@ -16,7 +16,7 @@ async def async_search(client, collection, question_embedding):
 
 
 async def question_preparation(question):
-    client = AsyncQdrantClient(host="localhost", port=6333, prefer_grpc=True)
+    client = AsyncQdrantClient(host="localhost", port=6333, prefer_grpc=False)
     collections = await client.get_collections()
     collection_names = [c.name for c in collections.collections]
     
